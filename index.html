@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Rainbow Bridge College — Technical &amp; Enterprise College, Enugu
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="nav-brand">
+          <img
+            src="images/Logo.png"
+            alt="RBC Logo"
+            class="nav-logo-img"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'flex';
+            "
+          />
+          <div class="nav-logo-fallback">RBC</div>
+          <div class="nav-brand-text">
+            <span class="nav-name">Rainbow Bridge College</span>
+            <span class="nav-tagline">Technical &amp; Enterprise College</span>
+          </div>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#programmes">Programmes</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+          <a
+            href="https://rainbowbridge.educare.school/admission-form"
+            class="nav-cta"
+            >Register Now</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div
+        class="hero-bg-img"
+        style="background-image: url(&quot;images/campus.png&quot;)"
+      ></div>
+      <div class="hero-overlay"></div>
+      <!-- Background SVG icons -->
+      <div class="hero-decor" aria-hidden="true">
+        <svg
+          class="decor-svg"
+          viewBox="0 0 600 600"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <circle
+            cx="80"
+            cy="120"
+            r="60"
+            fill="none"
+            stroke="rgba(200,145,26,0.15)"
+            stroke-width="2"
+          />
+          <circle
+            cx="80"
+            cy="120"
+            r="40"
+            fill="none"
+            stroke="rgba(200,145,26,0.1)"
+            stroke-width="1"
+          />
+          <path
+            d="M500 80 L530 140 L470 140 Z"
+            fill="none"
+            stroke="rgba(255,255,255,0.08)"
+            stroke-width="1.5"
+          />
+          <rect
+            x="440"
+            y="400"
+            width="80"
+            height="80"
+            rx="8"
+            fill="none"
+            stroke="rgba(200,145,26,0.12)"
+            stroke-width="1.5"
+            transform="rotate(20 480 440)"
+          />
+          <circle
+            cx="300"
+            cy="500"
+            r="100"
+            fill="none"
+            stroke="rgba(255,255,255,0.05)"
+            stroke-width="1"
+          />
+          <path
+            d="M20 350 Q60 300 100 350 Q140 400 180 350"
+            fill="none"
+            stroke="rgba(200,145,26,0.1)"
+            stroke-width="1.5"
+          />
+          <path
+            d="M50 450 L70 420 L90 450 L70 480 Z"
+            fill="none"
+            stroke="rgba(255,255,255,0.07)"
+            stroke-width="1"
+          />
+        </svg>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          Rainbow Bridge College Enugu State, Nigeria
+        </div>
+        <h1 class="hero-title">
+          Where Academics Meet<br /><em>Real Skills</em>
+        </h1>
+        <p class="hero-sub">
+          Every child graduates with a practical technical skill and the
+          confidence to succeed anywhere in the world.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://rainbowbridge.educare.school/admission-form"
+            class="btn btn-gold"
+            >Apply for Admission</a
+          >
+          <a href="#about" class="btn btn-ghost"
+            >Learn More <i class="fa fa-arrow-down"></i
+          ></a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- PILLARS STRIP -->
+    <div class="pillars-strip">
+      <div class="container pillars-inner">
+        <div class="pillar">
+          <i class="fa fa-graduation-cap"></i><span>Strong Academics</span>
+        </div>
+        <div class="pillar">
+          <i class="fa fa-wrench"></i><span>Practical Skills</span>
+        </div>
+        <div class="pillar">
+          <i class="fa fa-briefcase"></i><span>Enterprise Training</span>
+        </div>
+        <div class="pillar">
+          <i class="fa fa-star"></i><span>Character &amp; Leadership</span>
+        </div>
+        <div class="pillar">
+          <i class="fa fa-rocket"></i><span>Future-Ready Graduates</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-images">
+          <div class="img-stack">
+            <img
+              src="images/classroom.jpeg"
+              alt="Students in classroom"
+              class="img-main"
+            />
+            <img
+              src="images/library.jpeg"
+              alt="Students in library"
+              class="img-accent"
+            />
+            <div class="img-badge-float">
+              <span class="badge-num">100%</span>
+              <span class="badge-label">Skilled Graduates</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">About Us</p>
+          <h2 class="section-title">
+            Academic Excellence.<br />Practical Knowledge.<br /><em
+              >Real Future.</em
+            >
+          </h2>
+          <p class="about-desc">
+            At Rainbow Bridge College, we believe education must go beyond the
+            classroom. We combine rigorous academics with hands-on technical
+            training to produce graduates who are truly ready for life, work,
+            and enterprise.
+          </p>
+          <ul class="about-list">
+            <li>
+              <i class="fa fa-check-circle"></i> Skill-certified graduates with
+              verifiable qualifications
+            </li>
+            <li>
+              <i class="fa fa-check-circle"></i> Experienced faculty in
+              academics and vocational mentoring
+            </li>
+            <li>
+              <i class="fa fa-check-circle"></i> Modern workshops, science labs
+              &amp; tech-enabled classrooms
+            </li>
+            <li>
+              <i class="fa fa-check-circle"></i> Safe, values-driven campus in
+              Independence Layout, Enugu
+            </li>
+          </ul>
+          <a
+            href="https://rainbowbridge.educare.school/admission-form"
+            class="btn btn-red"
+            >Get Started Today</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMMES -->
+    <section class="programmes-section" id="programmes">
+      <div class="section-bg-decor" aria-hidden="true">
+        <svg
+          viewBox="0 0 800 400"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle
+            cx="700"
+            cy="50"
+            r="180"
+            fill="none"
+            stroke="rgba(139,26,26,0.06)"
+            stroke-width="2"
+          />
+          <circle
+            cx="700"
+            cy="50"
+            r="120"
+            fill="none"
+            stroke="rgba(139,26,26,0.04)"
+            stroke-width="1.5"
+          />
+          <circle
+            cx="100"
+            cy="350"
+            r="150"
+            fill="none"
+            stroke="rgba(200,145,26,0.05)"
+            stroke-width="2"
+          />
+          <path
+            d="M0 200 Q200 100 400 200 Q600 300 800 200"
+            fill="none"
+            stroke="rgba(139,26,26,0.04)"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+      <div class="container">
+        <p class="section-eyebrow text-center">Our Programmes</p>
+        <h2 class="section-title text-center">
+          Education Beyond<br />the Classroom
+        </h2>
+        <p class="section-sub text-center">
+          We prepare students not just for exams, but for life, work, enterprise
+          and leadership.
+        </p>
+        <div class="programmes-grid">
+          <div class="prog-card">
+            <div class="prog-icon"><i class="fa fa-book-open"></i></div>
+            <h3>Academic Excellence</h3>
+            <p>
+              Rigorous curriculum aligned with national standards, taught by
+              qualified and passionate educators.
+            </p>
+          </div>
+          <div class="prog-card prog-card--featured">
+            <div class="prog-icon"><i class="fa fa-tools"></i></div>
+            <h3 style="color: aliceblue;">Technical Skills</h3>
+            <p>
+              Hands-on training in electronics, woodwork, building construction,
+              welding and electrical installation.
+            </p>
+            <span class="prog-badge">Most Popular</span>
+          </div>
+          <div class="prog-card">
+            <div class="prog-icon"><i class="fa fa-camera"></i></div>
+            <h3>Creative Arts</h3>
+            <p>
+              Photography, media production and visual arts for the modern
+              creative and digital economy.
+            </p>
+          </div>
+          <div class="prog-card">
+            <div class="prog-icon"><i class="fa fa-chart-line"></i></div>
+            <h3>Enterprise Training</h3>
+            <p>
+              Business skills, financial literacy and entrepreneurial thinking
+              introduced from early secondary.
+            </p>
+          </div>
+          <div class="prog-card">
+            <div class="prog-icon"><i class="fa fa-users"></i></div>
+            <h3>Leadership &amp; Values</h3>
+            <p>
+              Character formation, civic responsibility and community service
+              programs woven into daily life.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY / WORKSHOP SHOWCASE -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <p class="section-eyebrow text-center">Life at RBC</p>
+        <h2 class="section-title text-center">
+          See Our Students<br />in Action
+        </h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large">
+          <img src="images/workshop.png" alt="Students in technical workshop" />
+          <div class="gallery-caption">
+            <i class="fa fa-tools"></i> Technical Workshop
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/library.jpeg" alt="Students studying in library" />
+          <div class="gallery-caption">
+            <i class="fa fa-book"></i> Learning Hub
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="images/classroom.jpeg" alt="Students in classroom" />
+          <div class="gallery-caption">
+            <i class="fa fa-pencil-alt"></i> Academic Sessions
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BANNER -->
+    <section class="stats-section">
+      <div class="stats-bg-decor" aria-hidden="true">
+        <svg
+          viewBox="0 0 1000 200"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <path
+            d="M-50 100 Q250 20 500 100 Q750 180 1050 100"
+            fill="none"
+            stroke="rgba(200,145,26,0.2)"
+            stroke-width="2"
+          />
+          <path
+            d="M-50 130 Q250 50 500 130 Q750 210 1050 130"
+            fill="none"
+            stroke="rgba(200,145,26,0.1)"
+            stroke-width="1"
+          />
+          <circle cx="200" cy="100" r="8" fill="rgba(200,145,26,0.3)" />
+          <circle cx="500" cy="100" r="8" fill="rgba(200,145,26,0.3)" />
+          <circle cx="800" cy="100" r="8" fill="rgba(200,145,26,0.3)" />
+        </svg>
+      </div>
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Practical Skill Graduates</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Enterprise Programmes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">JSS–SS</span>
+          <span class="stat-label">All Secondary Levels</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">Enugu</span>
+          <span class="stat-label">Independence Layout</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE / TESTIMONIAL -->
+    <section class="quote-section">
+      <div class="container quote-inner">
+        <div class="quote-icon"><i class="fa fa-quote-left"></i></div>
+        <blockquote>
+          "At Rainbow Bridge College, every child graduates with a practical
+          technical skill and the confidence to succeed anywhere in the world."
+        </blockquote>
+        <cite>— College Motto, Rainbow Bridge College Enugu</cite>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="register">
+      <div class="cta-bg-decor" aria-hidden="true">
+        <svg
+          viewBox="0 0 800 300"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle
+            cx="650"
+            cy="60"
+            r="120"
+            fill="none"
+            stroke="rgba(255,255,255,0.07)"
+            stroke-width="2"
+          />
+          <circle
+            cx="650"
+            cy="60"
+            r="80"
+            fill="none"
+            stroke="rgba(255,255,255,0.05)"
+            stroke-width="1.5"
+          />
+          <circle
+            cx="150"
+            cy="230"
+            r="100"
+            fill="none"
+            stroke="rgba(255,255,255,0.06)"
+            stroke-width="1.5"
+          />
+          <path
+            d="M0 150 Q200 80 400 150 Q600 220 800 150"
+            fill="none"
+            stroke="rgba(200,145,26,0.2)"
+            stroke-width="1.5"
+          />
+          <rect
+            x="350"
+            y="20"
+            width="60"
+            height="60"
+            rx="6"
+            fill="none"
+            stroke="rgba(255,255,255,0.06)"
+            stroke-width="1"
+            transform="rotate(30 380 50)"
+          />
+        </svg>
+      </div>
+      <div class="container cta-inner">
+        <p class="section-eyebrow" style="color: rgba(200, 145, 26, 0.9)">
+          Admissions Open
+        </p>
+        <h2>Ready to Give Your Child<br />a <em>Real Future?</em></h2>
+        <p>
+          Secure a place for your child at Rainbow Bridge College today. Limited
+          spaces available.
+        </p>
+        <div class="cta-actions">
+          <a href="tel:07060535422" class="btn btn-gold"
+            ><i class="fa fa-phone"></i> Call to Register</a
+          >
+          <a
+            href="http://www.rainbowbridge.edu.ng"
+            class="btn btn-ghost-white"
+            target="_blank"
+            ><i class="fa fa-globe"></i> Visit Website</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="footer-bg-decor" aria-hidden="true">
+        <svg
+          viewBox="0 0 800 400"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle
+            cx="750"
+            cy="350"
+            r="200"
+            fill="none"
+            stroke="rgba(200,145,26,0.06)"
+            stroke-width="1.5"
+          />
+          <circle
+            cx="50"
+            cy="50"
+            r="120"
+            fill="none"
+            stroke="rgba(255,255,255,0.04)"
+            stroke-width="1"
+          />
+          <path
+            d="M0 300 Q200 250 400 300 Q600 350 800 300"
+            fill="none"
+            stroke="rgba(200,145,26,0.05)"
+            stroke-width="1.5"
+          />
+        </svg>
+      </div>
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand-col">
+          <p class="footer-brand">Rainbow Bridge College</p>
+          <p class="footer-brand-sub">
+            A Technical &amp; Enterprise College committed to raising
+            future-ready graduates in Enugu State, Nigeria.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Twitter/X"
+              ><i class="fa-brands fa-x-twitter"></i
+            ></a>
+            <a href="#" aria-label="YouTube"
+              ><i class="fa-brands fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#programmes">Programmes</a>
+          <a href="#register">Admissions</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#">News &amp; Events</a>
+        </div>
+        <div class="footer-col">
+          <h4>Academics</h4>
+          <a href="#">Junior Secondary</a>
+          <a href="#">Senior Secondary</a>
+          <a href="#">Technical Track</a>
+          <a href="#">Enterprise Track</a>
+          <a href="#">Creative Arts</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="contact-row">
+            <i class="fa fa-phone"></i><a href="tel:07060535422">07060535422</a>
+          </div>
+          <div class="contact-row">
+            <i class="fa fa-globe"></i
+            ><a href="http://www.rainbowbridge.edu.ng" target="_blank"
+              >rainbowbridge.edu.ng</a
+            >
+          </div>
+          <div class="contact-row">
+            <i class="fa fa-map-marker-alt"></i
+            ><span>No 4 Nwakanwa Street, Independence Layout, Enugu State</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>© 2026 Rainbow Bridge College, Enugu. All rights reserved.</p>
+          <span class="footer-educare">
+            <p>Powered By:  </p>
+            <img src="images/Educare Logo copy 1.png" alt="Educare Logo" />
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 40);
+      });
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("navLinks");
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+        hamburger.classList.toggle("active");
+      });
+      navLinks.querySelectorAll("a").forEach((a) => {
+        a.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          hamburger.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
